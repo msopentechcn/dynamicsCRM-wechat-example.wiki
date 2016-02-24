@@ -48,7 +48,7 @@ Dynamics CRM在前端上可以用自定义表单来扩展表单的表现形式�
 
 Ribbon的机制过于复杂，直接编写Ribbon的XML文件会带来巨大的工作量。好在已经有人帮我们编写好了相应的工具，在这个示例中我们将会使用[Ribbon Workbench](https://www.develop1.net/public/Download%20Ribbon%20Workbench%202013.aspx)这个工具来完成对Ribbon的编写。
 
-我们首先下载Ribbon Workbench的zip包备用，之后登陆到Dynamics CRM上，切换到`设置`\`解决方案`，然后单击`导入`，选择我们已经下载好的zip包，按照导航的提示完成导入。确认Ribbon Workbench出现在你的解决方案列表中。Ribbon Workbench正常工作需要SilverLight，这意味着你不能在SilverLight不兼容的浏览器(比如较新的Google Chrome)上运行它。
+我们首先下载Ribbon Workbench的zip包备用，之后登陆到Dynamics CRM上，切换到`设置\解决方案`，然后单击`导入`，选择我们已经下载好的zip包，按照导航的提示完成导入。确认Ribbon Workbench出现在你的解决方案列表中。Ribbon Workbench正常工作需要SilverLight，这意味着你不能在SilverLight不兼容的浏览器(比如较新的Google Chrome)上运行它。
 
 #### 2. 新建一个解决方案
 
