@@ -106,3 +106,13 @@ Command Bar应该具有如下类似的外观
 关闭Ribbon Workbench，切换到`销售\活动`，单击工具栏中的信件，在信件的编辑页面中我们可以看到我们新添加的按钮。单击这个按钮，按照提示输入微信公众平台AppID和AppSecret，之后我们的js脚本会导入拉取的平台用户统计信息到信件的说明中，最终效果如图
 
 ##### 1) 填写基本信件，单击FETCH WECHAT按钮
+
+![step 1](https://raw.githubusercontent.com/msopentechcn/dynamicsCRM-wechat-example/master/wiki-pics/button-step1.png)
+
+##### 2) 按照提示填写AppID和AppSecret
+
+![step 2](https://raw.githubusercontent.com/msopentechcn/dynamicsCRM-wechat-example/master/wiki-pics/button-step2.png)
+
+##### 3) js将会自动将格式化的信息填写到信件中
+
+![step 3](https://raw.githubusercontent.com/msopentechcn/dynamicsCRM-wechat-example/master/wiki-pics/button-step3.png)
